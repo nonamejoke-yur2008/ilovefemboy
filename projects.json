@@ -39,6 +39,38 @@
           "diagram": "projects/flipper-c3/esp32/diagram.png"
         }
       ]
+    },
+    {
+      "id": "fz-s3",
+      "name": "Fz-S3",
+      "emoji": "⚡",
+      "description": "Flipper-style firmware for ESP32-S3 with Sub-GHz (CC1101), NRF24, NFC (PN532), infrared and an SD card.",
+      "boards": [
+        {
+          "id": "s3-supermini",
+          "name": "ESP32-S3 Super Mini",
+          "chip": "ESP32-S3",
+          "manifest": "projects/fz-s3/supermini/manifest.json",
+          "available": true,
+          "diagram": "projects/fz-s3/supermini/diagram.png"
+        },
+        {
+          "id": "s3-n16r8",
+          "name": "ESP32-S3 N16R8 (Fz_Port_S3)",
+          "chip": "ESP32-S3",
+          "manifest": "projects/fz-s3/n16r8/manifest.json",
+          "available": true,
+          "diagram": "projects/fz-s3/n16r8/diagram.png"
+        },
+        {
+          "id": "s3-n16r8-nommtn",
+          "name": "ESP32-S3 N16R8 (NoMMTN)",
+          "chip": "ESP32-S3",
+          "manifest": "projects/fz-s3/n16r8-nommtn/manifest.json",
+          "available": true,
+          "diagram": "projects/fz-s3/n16r8-nommtn/diagram.png"
+        }
+      ]
     }
   ]
 }
