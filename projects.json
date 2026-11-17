@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "nescat-plus",
+      "name": "NesCat-Plus",
+      "emoji": "🐱",
+      "description": "NES emulator for ESP32 with a 240x240 ST7789 display, microSD, PCM5102 audio and 8 buttons. Optional CC1101/NRF24 and infrared.",
+      "boards": [
+        {
+          "id": "esp32-wroom",
+          "name": "ESP32 WROOM (DevKit, 30-pin)",
+          "chip": "ESP32",
+          "manifest": "projects/nescat-plus/esp32/manifest.json",
+          "available": true,
+          "diagram": "projects/nescat-plus/esp32/diagram.png"
+        }
+      ]
+    },
+    {
+      "id": "flipper-c3",
+      "name": "FLIPPER-C3",
+      "emoji": "🐬",
+      "description": "A Flipper Zero-style device that is more affordable and compact. Sub-GHz, NRF24, infrared, Bluetooth, apps and games.",
+      "boards": [
+        {
+          "id": "esp32-c3-supermini",
+          "name": "ESP32-C3 Super Mini",
+          "chip": "ESP32-C3",
+          "manifest": "projects/flipper-c3/esp32c3/manifest.json",
+          "available": true,
+          "diagram": "projects/flipper-c3/esp32c3/diagram.png"
+        },
+        {
+          "id": "esp32-wroom",
+          "name": "ESP32 WROOM (DevKit)",
+          "chip": "ESP32",
+          "manifest": "projects/flipper-c3/esp32/manifest.json",
+          "available": true,
+          "diagram": "projects/flipper-c3/esp32/diagram.png"
+        }
+      ]
+    }
+  ]
+}
